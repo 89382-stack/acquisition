@@ -1,0 +1,1 @@
+resp=requests.get("https://query2.finance.yahoo.com/v8/finance/chart/MSFT?period1=1767916800&period2=1770894000&interval=1d&includePrePost=true&events=div%7Csplit%7Cearn&lang=en-US&region=US&source=cosaic")
